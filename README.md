@@ -4,7 +4,7 @@
 
 You see a puppy you can't adopt. You press his bell. Nothing is asked. The day he goes home, the bell rings, the door opens on the news, and you can pass your bell to the animal next door that has waited longest. Puppies ring often. Old dogs hardly ever do. So the animals everyone wants pay for the ones nobody clicks on.
 
-Live site: `LIVE_URL`  ·  Notebook: `NOTEBOOK_URL`  ·  Video: `VIDEO_URL`
+Live site: https://thek-piano-8265.github.io/petfinder-doorbell/  ·  Notebook: https://www.kaggle.com/code/thekpiano/doorbell-ask-only-when-there-is-good-news  ·  Video: https://youtu.be/uXVbnjBBFyA
 
 ## Try it in two minutes
 
@@ -26,7 +26,7 @@ python tests/browser_test.py              # the whole flow in a real browser, ne
 python tools/build_notebook.py --run      # retrains every model and rewrites site/model/
 ```
 
-`.github/workflows/pages.yml` runs the checks and publishes `site/` to GitHub Pages on every push to `main`.
+The live site is the contents of `site/`, published to GitHub Pages from the `gh-pages` branch.
 
 To put a bell on any other page:
 
@@ -54,6 +54,8 @@ To put a bell on any other page:
 | Home within 30 days? Still waiting after 100? LightGBM on listing details | 11,537 PetFinder.my listings | five-fold, each listing scored by a model that never saw it | AUC 0.70 and 0.76. Percentages match what happened. |
 
 The rules around the models matter as much. Nobody is asked twice in 30 days. Three unanswered asks and we stop asking. A new list starts on a published average gift per email. A random 10% pilot then corrects it, a little at a time: the average counts for as much as 300 asks.
+
+The public Kaggle run gives the same dollar results, with small shifts elsewhere: largest-gift sort 71% at 40%, and AUC 0.694 for 30 days.
 
 ## Limits, plainly
 
