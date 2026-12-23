@@ -1,0 +1,467 @@
+{
+ "note": "Invented for the demo. Photos are real animals used as stand-ins, see photos/credits.json",
+ "rescuers": {
+  "ina": {
+   "name": "Kak Ina",
+   "place": "Ipoh",
+   "about": "Feeds a lorong behind the wet market. 7 animals at home."
+  },
+  "wei": {
+   "name": "Uncle Wei",
+   "place": "George Town",
+   "about": "Retired bus driver. Takes the cats nobody claims."
+  }
+ },
+ "animals": [
+  {
+   "id": "milo",
+   "name": "Milo",
+   "type": "dog",
+   "age": 2,
+   "sex": "male",
+   "size": 2,
+   "waited": 6,
+   "rescuer": "ina",
+   "line": "Found in a longkang with sand in his ears.",
+   "wall": "#2c5aa0",
+   "door": "#7a1f2b",
+   "trim": "#f4efe2",
+   "needs": [
+    {
+     "what": "First vaccine",
+     "cost": 70,
+     "paid": 70
+    },
+    {
+     "what": "Deworming",
+     "cost": 25,
+     "paid": 25
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 5,
+   "words": 70,
+   "home": false,
+   "chain": [],
+   "listeners": 46,
+   "coins": 85
+  },
+  {
+   "id": "atok",
+   "name": "Atok",
+   "type": "dog",
+   "age": 132,
+   "sex": "male",
+   "size": 2,
+   "waited": 412,
+   "rescuer": "ina",
+   "line": "Eleven years old. Sits up when a motorbike slows down.",
+   "wall": "#d9a441",
+   "door": "#1f4e46",
+   "trim": "#fff6df",
+   "needs": [
+    {
+     "what": "Dental cleaning",
+     "cost": 180,
+     "paid": 40
+    },
+    {
+     "what": "Kibble, one month",
+     "cost": 95,
+     "paid": 0
+    },
+    {
+     "what": "Skin medicine",
+     "cost": 60,
+     "paid": 0
+    }
+   ],
+   "breed": "mixed",
+   "fur": 3,
+   "vacc": true,
+   "ster": true,
+   "healthy": false,
+   "fee": 0,
+   "photos": 2,
+   "words": 28,
+   "home": false,
+   "chain": [
+    "Tepung",
+    "Pandan"
+   ],
+   "listeners": 7,
+   "coins": 0
+  },
+  {
+   "id": "kuih",
+   "name": "Kuih",
+   "type": "dog",
+   "age": 3,
+   "sex": "female",
+   "size": 3,
+   "waited": 11,
+   "rescuer": "ina",
+   "line": "Sleeps on whichever shoe is newest.",
+   "wall": "#e9b7ae",
+   "door": "#23424f",
+   "trim": "#fffaf0",
+   "needs": [
+    {
+     "what": "First vaccine",
+     "cost": 70,
+     "paid": 30
+    },
+    {
+     "what": "Deworming",
+     "cost": 25,
+     "paid": 0
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 5,
+   "words": 70,
+   "home": false,
+   "chain": [],
+   "listeners": 31,
+   "coins": 40
+  },
+  {
+   "id": "satay",
+   "name": "Satay",
+   "type": "dog",
+   "age": 74,
+   "sex": "male",
+   "size": 2,
+   "waited": 203,
+   "rescuer": "ina",
+   "line": "Smiles with his eyes shut. Always for the same uncle.",
+   "wall": "#8fb8a5",
+   "door": "#5b2a1c",
+   "trim": "#f8f4e6",
+   "needs": [
+    {
+     "what": "Heartworm test",
+     "cost": 90,
+     "paid": 0
+    },
+    {
+     "what": "Kibble, one month",
+     "cost": 95,
+     "paid": 20
+    }
+   ],
+   "breed": "mixed",
+   "fur": 2,
+   "vacc": true,
+   "ster": true,
+   "healthy": true,
+   "fee": 0,
+   "photos": 3,
+   "words": 40,
+   "home": false,
+   "chain": [
+    "Pandan"
+   ],
+   "listeners": 9,
+   "coins": 10
+  },
+  {
+   "id": "kicap",
+   "name": "Kicap",
+   "type": "dog",
+   "age": 58,
+   "sex": "female",
+   "size": 2,
+   "waited": 167,
+   "rescuer": "ina",
+   "line": "Watches lizards. Has never caught one.",
+   "wall": "#c96a4b",
+   "door": "#f1e3c2",
+   "trim": "#fff",
+   "needs": [
+    {
+     "what": "Spay surgery",
+     "cost": 250,
+     "paid": 60
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 3,
+   "words": 35,
+   "home": false,
+   "chain": [],
+   "listeners": 12,
+   "coins": 0
+  },
+  {
+   "id": "santan",
+   "name": "Santan",
+   "type": "dog",
+   "age": 26,
+   "sex": "female",
+   "size": 3,
+   "waited": 48,
+   "rescuer": "ina",
+   "line": "One ear up, one ear still deciding.",
+   "wall": "#3f7f86",
+   "door": "#f0c14b",
+   "trim": "#fdf8ea",
+   "needs": [
+    {
+     "what": "Booster vaccine",
+     "cost": 70,
+     "paid": 0
+    },
+    {
+     "what": "Kibble, one month",
+     "cost": 95,
+     "paid": 0
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": true,
+   "healthy": true,
+   "fee": 0,
+   "photos": 5,
+   "words": 70,
+   "home": false,
+   "chain": [],
+   "listeners": 22,
+   "coins": 15
+  },
+  {
+   "id": "boba",
+   "name": "Boba",
+   "type": "cat",
+   "age": 2,
+   "sex": "female",
+   "size": 1,
+   "waited": 4,
+   "rescuer": "wei",
+   "line": "Rescued from a van engine in Jelutong.",
+   "wall": "#f0d9a8",
+   "door": "#a33b2c",
+   "trim": "#fffaf0",
+   "needs": [
+    {
+     "what": "First vaccine",
+     "cost": 60,
+     "paid": 60
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 5,
+   "words": 70,
+   "home": false,
+   "chain": [],
+   "listeners": 52,
+   "coins": 70
+  },
+  {
+   "id": "kapas",
+   "name": "Kapas",
+   "type": "cat",
+   "age": 3,
+   "sex": "male",
+   "size": 1,
+   "waited": 9,
+   "rescuer": "wei",
+   "line": "White until about eleven in the morning.",
+   "wall": "#54688f",
+   "door": "#efe6d2",
+   "trim": "#fff",
+   "needs": [
+    {
+     "what": "First vaccine",
+     "cost": 60,
+     "paid": 20
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 5,
+   "words": 70,
+   "home": false,
+   "chain": [],
+   "listeners": 38,
+   "coins": 35
+  },
+  {
+   "id": "oyen",
+   "name": "Oyen",
+   "type": "cat",
+   "age": 50,
+   "sex": "male",
+   "size": 2,
+   "waited": 95,
+   "rescuer": "wei",
+   "line": "Every street has an Oyen. This one is polite.",
+   "wall": "#7aa36f",
+   "door": "#2b2f55",
+   "trim": "#fffbe9",
+   "needs": [
+    {
+     "what": "Neuter surgery",
+     "cost": 150,
+     "paid": 0
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 5,
+   "words": 70,
+   "home": false,
+   "chain": [],
+   "listeners": 26,
+   "coins": 20
+  },
+  {
+   "id": "tompok",
+   "name": "Tompok",
+   "type": "cat",
+   "age": 84,
+   "sex": "female",
+   "size": 2,
+   "waited": 338,
+   "rescuer": "wei",
+   "line": "Seven years old. Will work from home with you.",
+   "wall": "#b85a6a",
+   "door": "#244b3c",
+   "trim": "#fff3ea",
+   "needs": [
+    {
+     "what": "Blood test",
+     "cost": 140,
+     "paid": 0
+    },
+    {
+     "what": "Kidney diet, one month",
+     "cost": 120,
+     "paid": 0
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": true,
+   "healthy": true,
+   "fee": 0,
+   "photos": 2,
+   "words": 30,
+   "home": false,
+   "chain": [
+    "Susu"
+   ],
+   "listeners": 8,
+   "coins": 0
+  },
+  {
+   "id": "kopi",
+   "name": "Kopi",
+   "type": "cat",
+   "age": 61,
+   "sex": "male",
+   "size": 2,
+   "waited": 241,
+   "rescuer": "wei",
+   "line": "Crosses the road like he owns the council.",
+   "wall": "#e6e0d0",
+   "door": "#1d3b63",
+   "trim": "#fff",
+   "needs": [
+    {
+     "what": "Neuter surgery",
+     "cost": 150,
+     "paid": 30
+    },
+    {
+     "what": "Kibble, one month",
+     "cost": 60,
+     "paid": 0
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 3,
+   "words": 33,
+   "home": false,
+   "chain": [
+    "Susu"
+   ],
+   "listeners": 10,
+   "coins": 5
+  },
+  {
+   "id": "belang",
+   "name": "Belang",
+   "type": "cat",
+   "age": 37,
+   "sex": "female",
+   "size": 1,
+   "waited": 132,
+   "rescuer": "wei",
+   "line": "Comes when called. Not when told.",
+   "wall": "#d77f3f",
+   "door": "#173f3f",
+   "trim": "#fff5e0",
+   "needs": [
+    {
+     "what": "Spay surgery",
+     "cost": 160,
+     "paid": 0
+    }
+   ],
+   "breed": "mixed",
+   "fur": 1,
+   "vacc": true,
+   "ster": false,
+   "healthy": true,
+   "fee": 0,
+   "photos": 4,
+   "words": 45,
+   "home": false,
+   "chain": [],
+   "listeners": 14,
+   "coins": 0
+  }
+ ],
+ "sponsor": {
+  "name": "a pet shop (simulated)",
+  "budget": 500,
+  "left": 500
+ }
+}
